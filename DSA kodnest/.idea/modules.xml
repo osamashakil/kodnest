@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/DSA/Searching/BinarySearch/BinarySearch.iml" filepath="$PROJECT_DIR$/DSA/Searching/BinarySearch/BinarySearch.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/Searching/BubbleSort/BubbleSort.iml" filepath="$PROJECT_DIR$/DSA/Searching/BubbleSort/BubbleSort.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/DSA kodnest.iml" filepath="$PROJECT_DIR$/.idea/DSA kodnest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/Searching/InsertionSort/InsertionSort.iml" filepath="$PROJECT_DIR$/DSA/Searching/InsertionSort/InsertionSort.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/Searching/Searching.iml" filepath="$PROJECT_DIR$/DSA/Searching/Searching.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/Searching/SelectionSort/SelectionSort.iml" filepath="$PROJECT_DIR$/DSA/Searching/SelectionSort/SelectionSort.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/Searching/BubbleSort/mERGEsORT/mERGEsORT.iml" filepath="$PROJECT_DIR$/DSA/Searching/BubbleSort/mERGEsORT/mERGEsORT.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/srray.iml" filepath="$PROJECT_DIR$/DSA/srray.iml" />
+    </modules>
+  </component>
+</project>
